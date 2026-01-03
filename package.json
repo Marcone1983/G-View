@@ -9,7 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@auth/core": "^0.34.3",
     "@auth/drizzle-adapter": "^1.11.1",
+    "@libsql/client": "^0.15.15",
     "@remotion/bundler": "^4.0.397",
     "@remotion/cli": "^4.0.397",
     "@remotion/renderer": "^4.0.397",
@@ -22,7 +24,8 @@
     "postgres": "^3.4.7",
     "react": "19.2.3",
     "react-dom": "19.2.3",
-    "remotion": "^4.0.397"
+    "remotion": "^4.0.397",
+    "wrangler": "^4.54.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
