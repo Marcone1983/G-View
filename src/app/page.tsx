@@ -12,16 +12,33 @@ export default function Home() {
             <Link href="/tv" className="text-muted hover:text-foreground transition-colors">
               TV Live
             </Link>
+            <Link href="/studio" className="text-muted hover:text-foreground transition-colors">
+              Crea la tua storia
+            </Link>
+            <Link href="/marketplace" className="text-muted hover:text-foreground transition-colors">
+              Marketplace
+            </Link>
+            <Link href="/leaderboard" className="text-muted hover:text-foreground transition-colors">
+              Leaderboard
+            </Link>
+            <Link href="/tournaments" className="text-muted hover:text-foreground transition-colors">
+              Tornei
+            </Link>
           </nav>
         </div>
       </header>
 
       <main className="pt-16 max-w-7xl mx-auto px-4 py-16">
         <h2 className="text-4xl font-bold text-foreground mb-4">GView - La Tua TV Personalizzata</h2>
-        <p className="text-lg text-muted mb-8">Guarda canali TV reali da tutto il mondo</p>
-        <Link href="/tv" className="inline-block px-6 py-3 bg-primary hover:bg-primary/90 text-white rounded-lg font-medium transition-colors">
-          Guarda TV Live
-        </Link>
+        <p className="text-lg text-muted mb-8">Guarda canali TV reali, crea storie, vendi i tuoi contenuti e vinci tornei</p>
+        <div className="flex gap-4">
+          <Link href="/tv" className="px-6 py-3 bg-primary hover:bg-primary/90 text-white rounded-lg font-medium transition-colors">
+            Guarda TV Live
+          </Link>
+          <Link href="/studio" className="px-6 py-3 bg-secondary hover:bg-secondary/90 text-white rounded-lg font-medium transition-colors">
+            Crea Video
+          </Link>
+        </div>
       </main>
     </div>
   );
